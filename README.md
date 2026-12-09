@@ -5,7 +5,8 @@ Static marketing site for Refit Consulting, an AI and automation consultancy for
 - `index.html`: the main one page site (hero graphic, services, process, industries, FAQ, contact)
 - `logos.html`: brand page with six logo concepts, palette and typography
 - `css/styles.css`, `js/main.js`: styles and small interactions (mobile menu, scroll reveal, form)
-- `logos/`: every mark as SVG in dark, light and app icon versions, plus `favicon.svg`
+- `brand/`: the final logo files (horizontal logo, mark, app icon and square profile picture) as SVG and PNG, for dark and light backgrounds. Lettering is converted to shapes, so no fonts are needed.
+- `logos/`: every concept mark as SVG in dark, light and app icon versions, plus `favicon.svg`
 
 No build step. Live at https://refitconsulting.org via GitHub Pages, served from the `claude/happy-keller-0swddg` branch (the `CNAME` file sets the domain). Anything pushed to that branch goes live within a minute or two.
 
