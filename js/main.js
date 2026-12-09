@@ -40,7 +40,7 @@ if ("IntersectionObserver" in window) {
 // Footer year
 document.getElementById("year").textContent = new Date().getFullYear();
 
-// Forms (contact and pricing request): submit via fetch once a real endpoint is configured
+// Contact form: submits via fetch once a real endpoint is configured
 document.querySelectorAll("form.form").forEach((form) => {
   const status = form.querySelector(".form__status");
   form.addEventListener("submit", async (e) => {

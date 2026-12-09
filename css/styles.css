@@ -97,10 +97,6 @@ p { margin: 0 0 1em; }
 .industries { display: flex; flex-wrap: wrap; gap: 12px; list-style: none; padding: 0; margin: 0; }
 .industries li { padding: 10px 20px; border: 1px solid var(--border-strong); border-radius: 999px; font-size: 15px; color: #c5d0db; }
 
-/* Pricing request */
-.form--inline { grid-template-columns: repeat(3, minmax(0, 1fr)) auto; align-items: end; gap: 32px; }
-.form--inline .form__status { grid-column: 1 / -1; margin: 0; }
-
 /* FAQ */
 .faq { border-top: 1px solid var(--border); }
 .faq details { border-bottom: 1px solid var(--border); }
@@ -153,7 +149,6 @@ p { margin: 0 0 1em; }
   .section-head, .contact { grid-template-columns: 1fr; gap: 24px; }
   .contact { gap: 56px; }
   .process { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 48px; }
-  .form--inline { grid-template-columns: 1fr; gap: 28px; }
 }
 @media (max-width: 680px) {
   body { font-size: 16px; }
