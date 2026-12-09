@@ -40,17 +40,26 @@ if ("IntersectionObserver" in window) {
 // Footer year
 document.getElementById("year").textContent = new Date().getFullYear();
 
-// Contact form: shows the thank-you message straight away and sends to FormSubmit
-// (which emails each submission) in the background. FormSubmit can take several
-// seconds to answer; if it fails, the visitor's text is restored with an error.
+// Contact form: swaps to a "Message sent" confirmation the moment Send is clicked,
+// then delivers to FormSubmit (which emails each submission) in the background.
+// FormSubmit can take several seconds to answer; if it fails, the form comes back
+// with the visitor's text restored and an error message.
 document.querySelectorAll("form.form").forEach((form) => {
   const status = form.querySelector(".form__status");
   const endpoint = form.action.replace("formsubmit.co/", "formsubmit.co/ajax/");
+
+  form.querySelector(".form__again").addEventListener("click", () => {
+    form.classList.remove("is-sent");
+    status.textContent = "";
+    form.querySelector("input:not([type=hidden]):not([name=_honey])").focus();
+  });
+
   form.addEventListener("submit", (e) => {
     e.preventDefault();
     const data = new FormData(form);
     form.reset();
-    status.textContent = "Thanks! We'll be in touch within one business day.";
+    status.textContent = "";
+    form.classList.add("is-sent");
 
     fetch(endpoint, { method: "POST", body: data, headers: { Accept: "application/json" }, keepalive: true })
       .then(async (res) => {
@@ -62,6 +71,7 @@ document.querySelectorAll("form.form").forEach((form) => {
           const field = form.elements[name];
           if (field && field.type !== "hidden" && name !== "_honey") field.value = value;
         }
+        form.classList.remove("is-sent");
         status.textContent = "Sorry, your message didn't send. Please try again or email refit.consulting@gmail.com.";
       });
   });

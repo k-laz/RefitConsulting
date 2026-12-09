@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/styles.css?v=3" />
 
   <!-- Local business structured data (helps local SEO) -->
   <script type="application/ld+json">
@@ -211,6 +211,12 @@
           <div class="field"><label for="message">What's taking up too much of your time?</label><textarea id="message" name="message"></textarea></div>
           <button type="submit" class="btn btn--primary">Send</button>
           <p class="form__status" role="status" aria-live="polite"></p>
+          <div class="form__done" role="status" aria-live="polite">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>
+            <h3>Message sent.</h3>
+            <p>Thanks for reaching out. We'll be in touch within one business day.</p>
+            <button type="button" class="link form__again">Send another message</button>
+          </div>
         </form>
       </div>
     </section>
@@ -226,6 +232,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=3"></script>
 </body>
 </html>
