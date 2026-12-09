@@ -63,3 +63,7 @@ form.addEventListener("submit", async (e) => {
     status.textContent = "Something went wrong. Please email hello@refitconsulting.ca instead.";
   }
 });
+
+// Pause the hero graphic's motion for visitors who prefer reduced motion
+const art = document.querySelector(".hero__art");
+if (art && window.matchMedia("(prefers-reduced-motion: reduce)").matches) art.pauseAnimations();

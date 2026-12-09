@@ -1,8 +1,8 @@
 # Refit Consulting website
 
-Static marketing site for Refit Consulting, an AI and automation consultancy for small and mid-sized businesses in Metro Vancouver.
+Static marketing site for Refit Consulting, an AI and automation consultancy for small and mid-sized businesses.
 
-- `index.html`: the main one page site (services, process, use cases, pricing, local, FAQ, contact)
+- `index.html`: the main one page site (hero graphic, services, process, industries, pricing, FAQ, contact)
 - `logos.html`: brand page with six logo concepts, palette and typography
 - `css/styles.css`, `js/main.js`: styles and small interactions (mobile menu, scroll reveal, form)
 - `logos/`: every mark as SVG in dark, light and app icon versions, plus `favicon.svg`
