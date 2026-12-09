@@ -46,7 +46,7 @@ document.querySelectorAll("form.form").forEach((form) => {
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
     if (form.action.includes("YOUR_FORM_ID")) {
-      status.textContent = "Form endpoint not connected yet. Please email hello@refitconsulting.ca for now.";
+      status.textContent = "Form endpoint not connected yet. Please email refit.consulting@gmail.com for now.";
       return;
     }
     status.textContent = "Sending...";
@@ -60,7 +60,7 @@ document.querySelectorAll("form.form").forEach((form) => {
       form.reset();
       status.textContent = "Thanks! We'll be in touch within one business day.";
     } catch {
-      status.textContent = "Something went wrong. Please email hello@refitconsulting.ca instead.";
+      status.textContent = "Something went wrong. Please email refit.consulting@gmail.com instead.";
     }
   });
 });

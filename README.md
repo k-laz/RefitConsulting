@@ -7,11 +7,10 @@ Static marketing site for Refit Consulting, an AI and automation consultancy for
 - `css/styles.css`, `js/main.js`: styles and small interactions (mobile menu, scroll reveal, form)
 - `logos/`: every mark as SVG in dark, light and app icon versions, plus `favicon.svg`
 
-No build step. Open `index.html` in a browser, or deploy the folder to Netlify, Vercel, Cloudflare Pages or GitHub Pages.
+No build step. Live at https://refitconsulting.org via GitHub Pages, served from the `claude/happy-keller-0swddg` branch (the `CNAME` file sets the domain). Anything pushed to that branch goes live within a minute or two.
 
 ## Before launch
 
 1. Replace `YOUR_FORM_ID` in `index.html` with a Formspree, Basin or Netlify Forms endpoint.
-2. Confirm the email address (`hello@refitconsulting.ca`) and domain.
-3. Add the LinkedIn URL in the footer.
-4. Add real testimonials and case studies once you have them.
+2. Add the LinkedIn URL in the footer.
+3. Add real testimonials and case studies once you have them.
