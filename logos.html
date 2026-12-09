@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Refit Consulting | Logo Concepts</title>
+  <link rel="icon" href="logos/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <style>
+    .lg-hero { padding: 72px 0 40px; }
+    .lg-hero h1 { font-size: clamp(36px, 5vw, 56px); }
+    .lg-hero p { color: var(--muted); max-width: 680px; font-size: 18px; }
+    .lg-back { display: inline-block; margin-bottom: 28px; color: var(--teal); font-size: 14px; font-weight: 600; }
+    .lg-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; padding-bottom: 64px; }
+    .lg-card { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 28px; }
+    .lg-card--rec { border-color: var(--teal); box-shadow: 0 30px 60px -36px var(--teal-glow); }
+    .lg-card header { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
+    .lg-card h2 { font-size: 22px; margin: 0; }
+    .lg-num { font-family: ui-monospace, Menlo, monospace; font-size: 13px; color: var(--muted); }
+    .lg-tag { margin-left: auto; font-size: 12px; font-weight: 600; color: var(--teal); background: var(--teal-dim); padding: 4px 10px; border-radius: 999px; }
+    .lg-tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 12px; }
+    .lg-tile { aspect-ratio: 1; border-radius: 14px; display: grid; place-items: center; border: 1px solid var(--border); }
+    .lg-tile img { width: 52%; }
+    .lg-tile--dark { background: #070b10; }
+    .lg-tile--light { background: #f4f7f9; }
+    .lg-tile--teal { background: linear-gradient(135deg, #2dd4bf, #0e7490); }
+    .lg-tile--teal img { width: 62%; border-radius: 22%; box-shadow: 0 10px 30px -8px rgba(0,0,0,.5); }
+    .lg-lockup { display: flex; align-items: center; gap: 14px; padding: 18px 22px; border-radius: 14px; margin-bottom: 12px; border: 1px solid var(--border); }
+    .lg-lockup img { width: 44px; height: 44px; }
+    .lg-lockup span { font-family: var(--font-head); font-weight: 700; font-size: 26px; letter-spacing: -0.02em; line-height: 1; }
+    .lg-lockup small { display: block; font-family: var(--font-body); font-size: 10px; font-weight: 600; letter-spacing: 0.32em; text-transform: uppercase; margin-top: 5px; opacity: .65; }
+    .lg-lockup--dark { background: #070b10; color: #e6edf3; }
+    .lg-lockup--light { background: #f4f7f9; color: #0b1118; }
+    .lg-card p { color: var(--muted); font-size: 15px; margin: 16px 0 12px; }
+    .lg-files { font-size: 12px; color: var(--muted); }
+    .lg-files code { background: var(--bg-2); border: 1px solid var(--border); padding: 2px 6px; border-radius: 6px; margin-right: 4px; color: #c5d0db; }
+    .lg-palette { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; margin: 8px 0 32px; }
+    .lg-swatch { border-radius: 14px; border: 1px solid var(--border); overflow: hidden; background: var(--surface); }
+    .lg-swatch i { display: block; height: 72px; }
+    .lg-swatch div { padding: 10px 12px; font-size: 13px; }
+    .lg-swatch b { display: block; font-weight: 600; }
+    .lg-swatch span { color: var(--muted); font-family: ui-monospace, Menlo, monospace; font-size: 12px; }
+    .lg-type { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 56px; }
+    .lg-type > div { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 22px; }
+    .lg-type .big { font-size: 40px; line-height: 1.1; margin: 6px 0; }
+    .lg-type small { color: var(--muted); }
+    @media (max-width: 900px) { .lg-grid, .lg-type { grid-template-columns: 1fr; } .lg-palette { grid-template-columns: repeat(3, 1fr); } }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="lg-hero">
+      <a class="lg-back" href="index.html">&larr; Back to website</a>
+      <span class="eyebrow" style="display:flex">Brand exploration</span>
+      <h1>Refit Consulting logo concepts</h1>
+      <p>Six directions for the mark, each shown on dark, on light, as an app icon and in a horizontal lockup. Concept 01 is used on the site today. All marks are simple SVG geometry, so they stay crisp from favicon to signage.</p>
+    </section>
+
+    <h2 style="font-size:22px">Palette</h2>
+    <div class="lg-palette">
+      <div class="lg-swatch"><i style="background:#070b10"></i><div><b>Midnight</b><span>#070B10</span></div></div>
+      <div class="lg-swatch"><i style="background:#101821"></i><div><b>Slate</b><span>#101821</span></div></div>
+      <div class="lg-swatch"><i style="background:#2dd4bf"></i><div><b>Refit Teal</b><span>#2DD4BF</span></div></div>
+      <div class="lg-swatch"><i style="background:#0d9488"></i><div><b>Deep Teal</b><span>#0D9488</span></div></div>
+      <div class="lg-swatch"><i style="background:#e6edf3"></i><div><b>Mist</b><span>#E6EDF3</span></div></div>
+      <div class="lg-swatch"><i style="background:#8b98a8"></i><div><b>Fog</b><span>#8B98A8</span></div></div>
+    </div>
+
+    <h2 style="font-size:22px">Typography</h2>
+    <div class="lg-type">
+      <div><small>Headings</small><div class="big" style="font-family:var(--font-head);font-weight:700">Space Grotesk</div><small>Technical, confident, a little geometric.</small></div>
+      <div><small>Body</small><div class="big" style="font-family:var(--font-body);font-weight:500">Inter</div><small>Highly legible on screens of every size.</small></div>
+    </div>
+
+    <h2 style="font-size:22px">Marks</h2>
+    <div class="lg-grid">
+      <article class="lg-card lg-card--rec">
+        <header><span class="lg-num">01</span><h2>Node R</h2><span class="lg-tag">Recommended</span></header>
+        <div class="lg-tiles">
+          <div class="lg-tile lg-tile--dark"><img src="logos/node-r-dark.svg" alt="Node R mark on dark"></div>
+          <div class="lg-tile lg-tile--light"><img src="logos/node-r-light.svg" alt="Node R mark on light"></div>
+          <div class="lg-tile lg-tile--teal"><img src="logos/node-r-app-icon.svg" alt="Node R app icon"></div>
+        </div>
+        <div class="lg-lockup lg-lockup--dark"><img src="logos/node-r-dark.svg" alt=""><span>Refit<small>Consulting</small></span></div>
+        <div class="lg-lockup lg-lockup--light"><img src="logos/node-r-light.svg" alt=""><span>Refit<small>Consulting</small></span></div>
+        <p>A geometric R whose leg ends in a data node. Reads as a monogram at small sizes and quietly signals connected systems and automation. Used in the website header.</p>
+        <div class="lg-files">Files: <code>node-r-dark.svg</code> <code>node-r-light.svg</code> <code>node-r-app-icon.svg</code></div>
+      </article>
+      <article class="lg-card">
+        <header><span class="lg-num">02</span><h2>Refit Loop</h2><span class="lg-tag">Process</span></header>
+        <div class="lg-tiles">
+          <div class="lg-tile lg-tile--dark"><img src="logos/refresh-loop-dark.svg" alt="Refit Loop mark on dark"></div>
+          <div class="lg-tile lg-tile--light"><img src="logos/refresh-loop-light.svg" alt="Refit Loop mark on light"></div>
+          <div class="lg-tile lg-tile--teal"><img src="logos/refresh-loop-app-icon.svg" alt="Refit Loop app icon"></div>
+        </div>
+        <div class="lg-lockup lg-lockup--dark"><img src="logos/refresh-loop-dark.svg" alt=""><span>Refit<small>Consulting</small></span></div>
+        <div class="lg-lockup lg-lockup--light"><img src="logos/refresh-loop-light.svg" alt=""><span>Refit<small>Consulting</small></span></div>
+        <p>Two arrows forming a continuous cycle around a small network. Tells the story of 'refitting' a business: audit, rebuild, improve, repeat.</p>
+        <div class="lg-files">Files: <code>refresh-loop-dark.svg</code> <code>refresh-loop-light.svg</code> <code>refresh-loop-app-icon.svg</code></div>
+      </article>
+      <article class="lg-card">
+        <header><span class="lg-num">03</span><h2>Smart Nut</h2><span class="lg-tag">Engineering</span></header>
+        <div class="lg-tiles">
+          <div class="lg-tile lg-tile--dark"><img src="logos/hex-nut-dark.svg" alt="Smart Nut mark on dark"></div>
+          <div class="lg-tile lg-tile--light"><img src="logos/hex-nut-light.svg" alt="Smart Nut mark on light"></div>
+          <div class="lg-tile lg-tile--teal"><img src="logos/hex-nut-app-icon.svg" alt="Smart Nut app icon"></div>
+        </div>
+        <div class="lg-lockup lg-lockup--dark"><img src="logos/hex-nut-dark.svg" alt=""><span>Refit<small>Consulting</small></span></div>
+        <div class="lg-lockup lg-lockup--light"><img src="logos/hex-nut-light.svg" alt=""><span>Refit<small>Consulting</small></span></div>
+        <p>A hex nut (the hardware of a 'refit') with a neural core inside. Solid, trustworthy and technical; works well embossed, on vehicles or as an app icon.</p>
+        <div class="lg-files">Files: <code>hex-nut-dark.svg</code> <code>hex-nut-light.svg</code> <code>hex-nut-app-icon.svg</code></div>
+      </article>
+      <article class="lg-card">
+        <header><span class="lg-num">04</span><h2>Peak Signal</h2><span class="lg-tag">Vancouver</span></header>
+        <div class="lg-tiles">
+          <div class="lg-tile lg-tile--dark"><img src="logos/peak-signal-dark.svg" alt="Peak Signal mark on dark"></div>
+          <div class="lg-tile lg-tile--light"><img src="logos/peak-signal-light.svg" alt="Peak Signal mark on light"></div>
+          <div class="lg-tile lg-tile--teal"><img src="logos/peak-signal-app-icon.svg" alt="Peak Signal app icon"></div>
+        </div>
+        <div class="lg-lockup lg-lockup--dark"><img src="logos/peak-signal-dark.svg" alt=""><span>Refit<small>Consulting</small></span></div>
+        <div class="lg-lockup lg-lockup--light"><img src="logos/peak-signal-light.svg" alt=""><span>Refit<small>Consulting</small></span></div>
+        <p>The North Shore mountains drawn as a rising growth chart over the water. A local nod that also says 'measurable results'. Great for a Vancouver audience.</p>
+        <div class="lg-files">Files: <code>peak-signal-dark.svg</code> <code>peak-signal-light.svg</code> <code>peak-signal-app-icon.svg</code></div>
+      </article>
+      <article class="lg-card">
+        <header><span class="lg-num">05</span><h2>Spark R</h2><span class="lg-tag">AI forward</span></header>
+        <div class="lg-tiles">
+          <div class="lg-tile lg-tile--dark"><img src="logos/spark-r-dark.svg" alt="Spark R mark on dark"></div>
+          <div class="lg-tile lg-tile--light"><img src="logos/spark-r-light.svg" alt="Spark R mark on light"></div>
+          <div class="lg-tile lg-tile--teal"><img src="logos/spark-r-app-icon.svg" alt="Spark R app icon"></div>
+        </div>
+        <div class="lg-lockup lg-lockup--dark"><img src="logos/spark-r-dark.svg" alt=""><span>Refit<small>Consulting</small></span></div>
+        <div class="lg-lockup lg-lockup--light"><img src="logos/spark-r-light.svg" alt=""><span>Refit<small>Consulting</small></span></div>
+        <p>A bold R paired with an AI sparkle. The most direct 'AI company' signal of the set; friendly and modern, best if AI is the headline service.</p>
+        <div class="lg-files">Files: <code>spark-r-dark.svg</code> <code>spark-r-light.svg</code> <code>spark-r-app-icon.svg</code></div>
+      </article>
+      <article class="lg-card">
+        <header><span class="lg-num">06</span><h2>Build Bracket</h2><span class="lg-tag">Tech</span></header>
+        <div class="lg-tiles">
+          <div class="lg-tile lg-tile--dark"><img src="logos/bracket-dark.svg" alt="Build Bracket mark on dark"></div>
+          <div class="lg-tile lg-tile--light"><img src="logos/bracket-light.svg" alt="Build Bracket mark on light"></div>
+          <div class="lg-tile lg-tile--teal"><img src="logos/bracket-app-icon.svg" alt="Build Bracket app icon"></div>
+        </div>
+        <div class="lg-lockup lg-lockup--dark"><img src="logos/bracket-dark.svg" alt=""><span>Refit<small>Consulting</small></span></div>
+        <div class="lg-lockup lg-lockup--light"><img src="logos/bracket-light.svg" alt=""><span>Refit<small>Consulting</small></span></div>
+        <p>Code brackets framing a forward arrow: 'we build what moves you forward'. Leans technical; strongest if you want to attract builders and tech savvy owners.</p>
+        <div class="lg-files">Files: <code>bracket-dark.svg</code> <code>bracket-light.svg</code> <code>bracket-app-icon.svg</code></div>
+      </article>
+    </div>
+  </main>
+</body>
+</html>
