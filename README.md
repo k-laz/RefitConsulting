@@ -11,6 +11,6 @@ No build step. Live at https://refitconsulting.org via GitHub Pages, served from
 
 ## Before launch
 
-1. Replace `YOUR_FORM_ID` in `index.html` with a Formspree, Basin or Netlify Forms endpoint.
+1. Contact form: submissions go to refit.consulting@gmail.com through FormSubmit. The first submission sends a one-time activation email that must be confirmed. FormSubmit then offers a random alias that can replace the email address in the form's `action`, so the address isn't in the page source.
 2. Add the LinkedIn URL in the footer.
 3. Add real testimonials and case studies once you have them.

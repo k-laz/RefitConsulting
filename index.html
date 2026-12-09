@@ -191,8 +191,11 @@
           </div>
         </div>
 
-        <!-- Replace YOUR_FORM_ID with a Formspree / Basin / Netlify Forms endpoint to receive submissions -->
-        <form class="form reveal" id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <!-- Submissions are forwarded to email by FormSubmit (formsubmit.co). js/main.js sends them to its /ajax/ endpoint. -->
+        <form class="form reveal" id="contactForm" action="https://formsubmit.co/refit.consulting@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="New enquiry from refitconsulting.org" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="text" name="_honey" class="form__honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
           <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required /></div>
           <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required /></div>
           <div class="field">

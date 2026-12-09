@@ -40,27 +40,29 @@ if ("IntersectionObserver" in window) {
 // Footer year
 document.getElementById("year").textContent = new Date().getFullYear();
 
-// Contact form: submits via fetch once a real endpoint is configured
+// Contact form: sent to FormSubmit's AJAX endpoint, which emails each submission
 document.querySelectorAll("form.form").forEach((form) => {
   const status = form.querySelector(".form__status");
+  const button = form.querySelector('button[type="submit"]');
+  const endpoint = form.action.replace("formsubmit.co/", "formsubmit.co/ajax/");
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
-    if (form.action.includes("YOUR_FORM_ID")) {
-      status.textContent = "Form endpoint not connected yet. Please email refit.consulting@gmail.com for now.";
-      return;
-    }
     status.textContent = "Sending...";
+    button.disabled = true;
     try {
-      const res = await fetch(form.action, {
+      const res = await fetch(endpoint, {
         method: "POST",
         body: new FormData(form),
         headers: { Accept: "application/json" },
       });
-      if (!res.ok) throw new Error("Request failed");
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || String(data.success) !== "true") throw new Error(data.message || "Request failed");
       form.reset();
       status.textContent = "Thanks! We'll be in touch within one business day.";
     } catch {
       status.textContent = "Something went wrong. Please email refit.consulting@gmail.com instead.";
+    } finally {
+      button.disabled = false;
     }
   });
 });
