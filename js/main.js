@@ -40,30 +40,30 @@ if ("IntersectionObserver" in window) {
 // Footer year
 document.getElementById("year").textContent = new Date().getFullYear();
 
-// Contact form: sent to FormSubmit's AJAX endpoint, which emails each submission
+// Contact form: shows the thank-you message straight away and sends to FormSubmit
+// (which emails each submission) in the background. FormSubmit can take several
+// seconds to answer; if it fails, the visitor's text is restored with an error.
 document.querySelectorAll("form.form").forEach((form) => {
   const status = form.querySelector(".form__status");
-  const button = form.querySelector('button[type="submit"]');
   const endpoint = form.action.replace("formsubmit.co/", "formsubmit.co/ajax/");
-  form.addEventListener("submit", async (e) => {
+  form.addEventListener("submit", (e) => {
     e.preventDefault();
-    status.textContent = "Sending...";
-    button.disabled = true;
-    try {
-      const res = await fetch(endpoint, {
-        method: "POST",
-        body: new FormData(form),
-        headers: { Accept: "application/json" },
+    const data = new FormData(form);
+    form.reset();
+    status.textContent = "Thanks! We'll be in touch within one business day.";
+
+    fetch(endpoint, { method: "POST", body: data, headers: { Accept: "application/json" }, keepalive: true })
+      .then(async (res) => {
+        const json = await res.json().catch(() => ({}));
+        if (!res.ok || String(json.success) !== "true") throw new Error(json.message || "Request failed");
+      })
+      .catch(() => {
+        for (const [name, value] of data) {
+          const field = form.elements[name];
+          if (field && field.type !== "hidden" && name !== "_honey") field.value = value;
+        }
+        status.textContent = "Sorry, your message didn't send. Please try again or email refit.consulting@gmail.com.";
       });
-      const data = await res.json().catch(() => ({}));
-      if (!res.ok || String(data.success) !== "true") throw new Error(data.message || "Request failed");
-      form.reset();
-      status.textContent = "Thanks! We'll be in touch within one business day.";
-    } catch {
-      status.textContent = "Something went wrong. Please email refit.consulting@gmail.com instead.";
-    } finally {
-      button.disabled = false;
-    }
   });
 });
 
