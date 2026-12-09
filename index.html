@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Refit Consulting | AI &amp; Automation for Vancouver</title>
-  <meta name="claude:search" content="A dark, turquoise accented one page website for an AI and automation consultancy serving small businesses. Visitors browse services, a four step process, industry use cases, pricing tiers, an FAQ and a contact form. Includes a separate brand page with six logo concepts, palette and typography." />
+  <meta name="claude:search" content="A minimal, dark one page website with a turquoise accent for an AI and automation consultancy serving small businesses. Visitors read a large headline, four services, a four step process, pricing tiers, an FAQ and a simple contact form. Includes a separate brand page with six logo concepts, palette and typography." />
   <meta name="description" content="Refit Consulting helps Vancouver small and mid-sized businesses save time and grow with AI, workflow automation, websites, SEO and practical tech advisory." />
   <meta name="theme-color" content="#070b10">
   <link rel="icon" href="logos/favicon.svg" type="image/svg+xml" />
@@ -16,7 +16,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 
   <!-- Local business structured data (helps local SEO) -->
@@ -34,383 +34,166 @@
 </head>
 <body>
 
-  <!-- ========== NAV ========== -->
   <header class="nav" id="nav">
     <div class="container nav__inner">
       <a href="#top" class="brand" aria-label="Refit Consulting home">
-        <svg viewBox="0 0 40 40" aria-hidden="true">
-          <rect x="0.5" y="0.5" width="39" height="39" rx="10" fill="#0f1a22" stroke="rgba(45,212,191,0.35)"/>
-          <path d="M13 30V10h9a6 6 0 0 1 0 12h-9" fill="none" stroke="#e6edf3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M21 22l7 8" fill="none" stroke="#2dd4bf" stroke-width="3" stroke-linecap="round"/>
-          <circle cx="28" cy="30" r="3" fill="#2dd4bf"/>
-          <circle cx="13" cy="30" r="2.4" fill="#2dd4bf"/>
+        <svg viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M20 50V14h15a10.5 10.5 0 0 1 0 21H20" fill="none" stroke="#e6edf3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M34 35l12 15" fill="none" stroke="#2dd4bf" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="46" cy="50" r="5" fill="#2dd4bf"/>
+          <circle cx="20" cy="50" r="4" fill="#2dd4bf"/>
         </svg>
-        <span>Refit<small>Consulting</small></span>
+        Refit
       </a>
       <nav class="nav__links" id="navLinks" aria-label="Primary">
         <a href="#services">Services</a>
-        <a href="#process">How it works</a>
-        <a href="#use-cases">Use cases</a>
+        <a href="#process">Process</a>
         <a href="#pricing">Pricing</a>
         <a href="#faq">FAQ</a>
-        <a href="#contact" class="btn btn--primary">Book a free call</a>
+        <a href="#contact" class="nav__cta">Book a call</a>
       </nav>
       <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg>
       </button>
     </div>
   </header>
 
   <main id="top">
 
-    <!-- ========== HERO ========== -->
     <section class="hero">
-      <div class="container hero__grid">
-        <div>
-          <span class="eyebrow">AI &amp; Automation for Vancouver SMBs</span>
-          <h1>Refit your business for the <span class="teal">AI era.</span></h1>
-          <p class="hero__lead">
-            We help small and mid-sized businesses across Metro Vancouver cut busywork, win more customers online,
-            and make smart technology decisions. Practical AI, built around how you already work.
-          </p>
-          <div class="hero__cta">
-            <a href="#contact" class="btn btn--primary">
-              Get a free automation audit
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a>
-            <a href="#services" class="btn btn--ghost">Explore services</a>
-          </div>
-          <div class="hero__meta">
-            <div>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-              Locally based, meets in person
-            </div>
-            <div>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg>
-              Privacy first (PIPEDA &amp; BC PIPA aware)
-            </div>
-            <div>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-              Fixed scopes, no surprise invoices
-            </div>
-          </div>
+      <div class="container">
+        <span class="eyebrow">AI &amp; automation consulting, Vancouver</span>
+        <h1>Less busywork. More business<span>.</span></h1>
+        <p class="hero__lead">We help small and mid-sized businesses in Metro Vancouver put AI and automation to work, in plain English and around the way you already operate.</p>
+        <div class="hero__cta">
+          <a href="#contact" class="btn btn--primary">Book a free call</a>
+          <a href="#services" class="link">See what we do</a>
         </div>
-
-        <!-- Automation flow visual -->
-        <div class="flow" aria-label="Example automation: a new web lead handled automatically">
-          <div class="flow__bar">
-            <div class="flow__dots"><i></i><i></i><i></i></div>
-            <span>lead-intake.workflow</span>
-            <span class="flow__status">Live</span>
-          </div>
-
-          <div class="flow__step">
-            <div class="flow__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div>
-            <div><strong>New enquiry arrives</strong><span>Website form, email or Google Business</span></div>
-            <em>0s</em>
-          </div>
-          <div class="flow__line"></div>
-          <div class="flow__step flow__step--ai">
-            <div class="flow__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></div>
-            <div><strong>AI qualifies &amp; drafts a reply</strong><span>Sorts by job type, urgency and budget</span></div>
-            <em>4s</em>
-          </div>
-          <div class="flow__line"></div>
-          <div class="flow__step">
-            <div class="flow__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></div>
-            <div><strong>CRM &amp; spreadsheet updated</strong><span>No copy and paste, no missed leads</span></div>
-            <em>6s</em>
-          </div>
-          <div class="flow__line"></div>
-          <div class="flow__step">
-            <div class="flow__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/><path d="M9 15l2 2 4-4"/></svg></div>
-            <div><strong>Consult booked on your calendar</strong><span>Customer gets a confirmation text</span></div>
-            <em>2m</em>
-          </div>
-
-          <div class="flow__foot">
-            <div class="flow__kpi"><b>24/7</b><small>Response</small></div>
-            <div class="flow__kpi"><b>0</b><small>Manual entry</small></div>
-            <div class="flow__kpi"><b>&lt;5 min</b><small>Lead to booking</small></div>
-          </div>
+        <div class="hero__meta">
+          <span>Locally based, meets in person</span>
+          <span>Built with Canadian privacy in mind</span>
+          <span>Fixed scopes, clear pricing</span>
         </div>
       </div>
     </section>
 
-    <!-- ========== TOOLS STRIP ========== -->
-    <div class="strip">
-      <div class="container strip__inner">
-        <p>WE WORK WITH THE TOOLS YOU ALREADY USE</p>
-        <ul>
-          <li>Google Workspace</li>
-          <li>Microsoft 365</li>
-          <li>QuickBooks</li>
-          <li>Shopify</li>
-          <li>HubSpot</li>
-          <li>Zapier &amp; Make</li>
-          <li>Slack</li>
-        </ul>
-      </div>
-    </div>
-
-    <!-- ========== SERVICES ========== -->
     <section class="section" id="services">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">What we do</span>
-          <h2>Four ways we help you work smarter</h2>
-          <p>Start with one, or combine them. Every engagement is scoped around a clear business outcome: more time, more leads, or lower costs.</p>
+          <h2>What we do</h2>
+          <p>Four services, one goal: give you back time and help you grow. Start with one or combine them.</p>
         </div>
-
         <div class="services">
-          <article class="card reveal">
-            <span class="card__tag">01</span>
-            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 6h7M7.2 8.2l3.6 7.4M16.8 8.2l-3.6 7.4"/></svg></div>
-            <h3>Workflow &amp; Business Automation</h3>
-            <p>We map the repetitive tasks eating your team's week, then automate them end to end so work moves on its own.</p>
-            <ul>
-              <li>Lead intake, quoting and follow up sequences</li>
-              <li>Invoicing, bookkeeping and payment reminders</li>
-              <li>Scheduling, onboarding and internal approvals</li>
-              <li>Reporting dashboards that update themselves</li>
-            </ul>
+          <article class="service reveal">
+            <span class="service__num">01</span>
+            <h3>Workflow automation</h3>
+            <p>Lead intake, quoting, invoicing, scheduling and reporting that run on their own, connected to the tools you already use.</p>
           </article>
-
-          <article class="card reveal">
-            <span class="card__tag">02</span>
-            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="7" width="14" height="12" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9.5 16h5"/><path d="M2 12h3M19 12h3"/></svg></div>
-            <h3>AI Assistants &amp; Integration</h3>
-            <p>Custom AI tools trained on your business, plugged into your existing systems and kept under your control.</p>
-            <ul>
-              <li>Website chat and phone assistants that book jobs</li>
-              <li>Internal knowledge bots for SOPs and policies</li>
-              <li>Document, email and proposal drafting</li>
-              <li>Data extraction from invoices, forms and PDFs</li>
-            </ul>
+          <article class="service reveal">
+            <span class="service__num">02</span>
+            <h3>AI assistants</h3>
+            <p>Chat and phone assistants that answer customers and book jobs, plus internal tools that draft documents and find answers fast.</p>
           </article>
-
-          <article class="card reveal">
-            <span class="card__tag">03</span>
-            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/><path d="M7 13l3-3 2 2 4-4"/></svg></div>
-            <h3>Websites, Media &amp; SEO</h3>
-            <p>Fast, modern websites and content that get you found by Vancouver customers on Google and in AI search.</p>
-            <ul>
-              <li>Website design, rebuilds and landing pages</li>
-              <li>Local SEO and Google Business Profile optimisation</li>
-              <li>AI search visibility (ChatGPT, Gemini, Perplexity)</li>
-              <li>Content, photo and short form video workflows</li>
-            </ul>
+          <article class="service reveal">
+            <span class="service__num">03</span>
+            <h3>Web, media &amp; SEO</h3>
+            <p>Fast, modern websites and content that help Vancouver customers find you on Google, Maps and AI search.</p>
           </article>
-
-          <article class="card reveal">
-            <span class="card__tag">04</span>
-            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></div>
-            <h3>Tech &amp; AI Advisory</h3>
-            <p>A senior technology partner without the full time salary. Honest advice on what to adopt, what to skip and how to roll it out.</p>
-            <ul>
-              <li>AI readiness assessments and roadmaps</li>
-              <li>Software selection and vendor negotiation</li>
-              <li>AI usage policies, privacy and security basics</li>
-              <li>Team training and fractional CTO support</li>
-            </ul>
+          <article class="service reveal">
+            <span class="service__num">04</span>
+            <h3>Tech &amp; AI advisory</h3>
+            <p>Honest guidance on what to adopt and what to skip: roadmaps, software selection, AI policies and team training.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ========== PROCESS ========== -->
-    <section class="section section--alt" id="process">
-      <div class="container">
-        <div class="section-head section-head--center reveal">
-          <span class="eyebrow">How it works</span>
-          <h2>From first call to working systems</h2>
-          <p>A simple, low risk process. You see value in weeks, not quarters, and you own everything we build.</p>
-        </div>
-        <div class="process">
-          <div class="step reveal">
-            <div class="step__num">1</div>
-            <h3>Discover</h3>
-            <p>A free 30 minute call to understand your business, your tools and where time and money are leaking.</p>
-            <small>Free</small>
-          </div>
-          <div class="step reveal">
-            <div class="step__num">2</div>
-            <h3>Audit &amp; Blueprint</h3>
-            <p>We shadow your workflows and deliver a prioritised plan with costs, timelines and expected savings.</p>
-            <small>1 to 2 weeks</small>
-          </div>
-          <div class="step reveal">
-            <div class="step__num">3</div>
-            <h3>Build &amp; Launch</h3>
-            <p>We build, test and launch in short sprints, starting with the quickest wins so you see results early.</p>
-            <small>2 to 6 weeks</small>
-          </div>
-          <div class="step reveal">
-            <div class="step__num">4</div>
-            <h3>Train &amp; Support</h3>
-            <p>Hands on training for your team, clear documentation, and ongoing monitoring so nothing breaks quietly.</p>
-            <small>Ongoing</small>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== USE CASES ========== -->
-    <section class="section" id="use-cases">
+    <section class="section" id="process">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">Use cases</span>
-          <h2>Built for the businesses that keep Vancouver running</h2>
-          <p>A few examples of what we automate for local teams. Every business is different, so we always start with your workflow.</p>
+          <h2>How it works</h2>
+          <p>Low risk and quick to show value. You own everything we build.</p>
         </div>
-        <div class="uses">
-          <div class="use reveal">
-            <div class="use__head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg><h3>Trades &amp; Contractors</h3></div>
-            <p><b>Instant quote requests</b> answered after hours, jobs auto scheduled, and invoices sent the moment work is marked done.</p>
-          </div>
-          <div class="use reveal">
-            <div class="use__head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21C7 17 3 13.5 3 9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 4.5-4 8-9 12z"/><path d="M8 11h2l1-2 2 4 1-2h2"/></svg><h3>Clinics &amp; Wellness</h3></div>
-            <p><b>Fewer no shows</b> with smart reminders, digital intake forms, and AI drafted notes that stay privacy compliant.</p>
-          </div>
-          <div class="use reveal">
-            <div class="use__head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><h3>Real Estate &amp; Property</h3></div>
-            <p><b>Listings and follow ups</b> written in your voice, tenant requests triaged, and every lead logged in your CRM.</p>
-          </div>
-          <div class="use reveal">
-            <div class="use__head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v8a3 3 0 0 0 3 3v7M7 3v5M10 3v8a3 3 0 0 1-3 3"/><path d="M17 21V3c-2 1-3 3.5-3 7s1 4 3 4"/></svg><h3>Restaurants &amp; Hospitality</h3></div>
-            <p><b>Reviews answered</b>, reservations and catering enquiries handled, and supplier orders tracked automatically.</p>
-          </div>
-          <div class="use reveal">
-            <div class="use__head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg><h3>Professional Services</h3></div>
-            <p><b>Client onboarding on autopilot</b>: engagement letters, document collection, reminders and billing in one flow.</p>
-          </div>
-          <div class="use reveal">
-            <div class="use__head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></svg><h3>Retail &amp; E-commerce</h3></div>
-            <p><b>Product descriptions, inventory alerts</b> and customer support handled by AI, with a human in the loop when it matters.</p>
-          </div>
+        <div class="process">
+          <div class="step reveal"><b>01</b><h3>Discover</h3><p>A free 30 minute call about your business and where time is leaking.</p></div>
+          <div class="step reveal"><b>02</b><h3>Plan</h3><p>An audit and a prioritised roadmap with costs and expected savings.</p></div>
+          <div class="step reveal"><b>03</b><h3>Build</h3><p>We launch in short sprints, quickest wins first.</p></div>
+          <div class="step reveal"><b>04</b><h3>Support</h3><p>Training, documentation and monitoring so nothing breaks quietly.</p></div>
         </div>
       </div>
     </section>
 
-    <!-- ========== PRICING ========== -->
-    <section class="section section--alt" id="pricing">
+    <section class="section" id="industries">
       <div class="container">
-        <div class="section-head section-head--center reveal">
-          <span class="eyebrow">Ways to work together</span>
-          <h2>Clear scopes. Transparent pricing.</h2>
-          <p>Every project starts with a fixed quote. No hourly meters running in the background.</p>
+        <div class="section-head reveal">
+          <h2>Who we work with</h2>
+          <p>Owner led teams of 1 to 50 people across Metro Vancouver.</p>
         </div>
-        <div class="pricing">
-          <div class="plan reveal">
-            <h3>AI Readiness Audit</h3>
-            <p class="plan__desc">Find out exactly where AI and automation will pay off in your business.</p>
-            <span class="plan__from">Fixed price</span>
-            <div class="plan__price">$1,500 <small>CAD</small></div>
-            <ul>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Workflow and tools review</li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Top 5 opportunities with ROI estimates</li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>90 day implementation roadmap</li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Credited toward your first build</li>
-            </ul>
-            <a href="#contact" class="btn btn--ghost">Book an audit</a>
-          </div>
-          <div class="plan plan--featured reveal">
-            <span class="plan__badge">MOST POPULAR</span>
-            <h3>Automation Sprint</h3>
-            <p class="plan__desc">Design, build and launch your highest impact automations in weeks.</p>
-            <span class="plan__from">Starting at</span>
-            <div class="plan__price">$4,500 <small>CAD / project</small></div>
-            <ul>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>2 to 4 workflows built end to end</li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>AI assistant or website upgrade</li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Team training and documentation</li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>30 days of post launch support</li>
-            </ul>
-            <a href="#contact" class="btn btn--primary">Start a sprint</a>
-          </div>
-          <div class="plan reveal">
-            <h3>Fractional AI Partner</h3>
-            <p class="plan__desc">Ongoing advisory, optimisation and new builds as your business grows.</p>
-            <span class="plan__from">Starting at</span>
-            <div class="plan__price">$1,200 <small>CAD / month</small></div>
-            <ul>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Monthly strategy session</li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Monitoring and maintenance</li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>SEO and content reporting</li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Priority support, cancel anytime</li>
-            </ul>
-            <a href="#contact" class="btn btn--ghost">Talk to us</a>
-          </div>
-        </div>
-        <p class="pricing__note">Prices exclude GST. Software subscriptions (if any) are billed directly to you, so you always own your accounts.</p>
+        <ul class="industries reveal">
+          <li>Trades &amp; contractors</li>
+          <li>Clinics &amp; wellness</li>
+          <li>Real estate</li>
+          <li>Restaurants &amp; hospitality</li>
+          <li>Professional services</li>
+          <li>Retail &amp; e-commerce</li>
+        </ul>
       </div>
     </section>
 
-    <!-- ========== LOCAL ========== -->
-    <section class="section" id="local">
-      <div class="container local">
-        <div class="reveal">
-          <span class="eyebrow">Local partner</span>
-          <h2 style="font-size: clamp(32px, 4vw, 46px);">Vancouver based. Plain English. In person when it counts.</h2>
-          <p style="color: var(--muted); font-size: 18px;">Big consultancies are built for enterprises. We're built for the owner who wears five hats and needs things to just work.</p>
-          <div class="local__list">
-            <div class="local__item">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg>
-              <div><h4>We come to you</h4><p>On site workshops anywhere from the North Shore to Langley.</p></div>
-            </div>
-            <div class="local__item">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/></svg>
-              <div><h4>Canadian privacy built in</h4><p>Designed with PIPEDA and BC PIPA in mind, with Canadian data residency options where available.</p></div>
-            </div>
-            <div class="local__item">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-              <div><h4>No jargon, no lock in</h4><p>You own your accounts, data and automations. We document everything.</p></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="map reveal" aria-hidden="true">
-          <svg viewBox="0 0 400 360" fill="none">
-            <!-- stylised mountains (North Shore) -->
-            <path d="M0 110 L60 60 L95 85 L150 30 L205 80 L240 55 L300 95 L350 50 L400 85" stroke="rgba(148,163,184,0.25)" stroke-width="1.5"/>
-            <!-- water line -->
-            <path d="M0 150 C80 140 120 165 200 150 S330 140 400 155" stroke="rgba(45,212,191,0.25)" stroke-width="1.5" stroke-dasharray="4 6"/>
-            <!-- connections -->
-            <g stroke="rgba(45,212,191,0.45)" stroke-width="1.2">
-              <path d="M170 205 L105 135"/><path d="M170 205 L245 130"/><path d="M170 205 L280 215"/>
-              <path d="M170 205 L150 290"/><path d="M170 205 L330 270"/><path d="M170 205 L330 175"/><path d="M170 205 L60 200"/>
-            </g>
-            <!-- nodes -->
-            <g fill="#2dd4bf">
-              <circle cx="105" cy="135" r="4"/><circle cx="245" cy="130" r="4"/><circle cx="280" cy="215" r="4"/>
-              <circle cx="150" cy="290" r="4"/><circle cx="330" cy="270" r="4"/><circle cx="330" cy="175" r="4"/><circle cx="60" cy="200" r="4"/>
-            </g>
-            <circle cx="170" cy="205" r="26" fill="rgba(45,212,191,0.12)"/>
-            <circle cx="170" cy="205" r="9" fill="#2dd4bf"/>
-          </svg>
-          <span class="map__label map__label--main" style="left: 41%; top: 63%;">Vancouver</span>
-          <span class="map__label" style="left: 16%; top: 31%;">West Van</span>
-          <span class="map__label" style="left: 58%; top: 29%;">North Van</span>
-          <span class="map__label" style="left: 72%; top: 59%;">Burnaby</span>
-          <span class="map__label" style="left: 83%; top: 46%;">Coquitlam</span>
-          <span class="map__label" style="left: 33%; top: 84%;">Richmond</span>
-          <span class="map__label" style="left: 80%; top: 78%;">Surrey</span>
-          <span class="map__label" style="left: 6%; top: 59%;">UBC</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== FAQ ========== -->
-    <section class="section section--alt" id="faq">
+    <section class="section" id="pricing">
       <div class="container">
-        <div class="section-head section-head--center reveal">
-          <span class="eyebrow">FAQ</span>
-          <h2>Questions owners ask us</h2>
+        <div class="section-head reveal">
+          <h2>Pricing</h2>
+          <p>Every project starts with a fixed quote. No hourly meter running in the background.</p>
+        </div>
+        <div class="pricing reveal">
+          <div class="plan">
+            <h3>Readiness audit</h3>
+            <p class="plan__desc">Find where AI will pay off.</p>
+            <div class="plan__price">$1,500<small>CAD, fixed</small></div>
+            <ul>
+              <li>Workflow and tools review</li>
+              <li>Top opportunities with ROI</li>
+              <li>90 day roadmap</li>
+            </ul>
+            <a href="#contact" class="link">Book an audit</a>
+          </div>
+          <div class="plan">
+            <h3>Automation sprint</h3>
+            <p class="plan__desc">Build and launch your biggest wins.</p>
+            <div class="plan__price">$4,500+<small>CAD per project</small></div>
+            <ul>
+              <li>2 to 4 workflows end to end</li>
+              <li>Team training</li>
+              <li>30 days of support</li>
+            </ul>
+            <a href="#contact" class="link">Start a sprint</a>
+          </div>
+          <div class="plan">
+            <h3>Ongoing partner</h3>
+            <p class="plan__desc">Advisory and improvements as you grow.</p>
+            <div class="plan__price">$1,200+<small>CAD per month</small></div>
+            <ul>
+              <li>Monthly strategy session</li>
+              <li>Monitoring and maintenance</li>
+              <li>Cancel anytime</li>
+            </ul>
+            <a href="#contact" class="link">Talk to us</a>
+          </div>
+        </div>
+        <p class="pricing__note">Prices exclude GST. Software subscriptions are billed to you directly, so you always own your accounts.</p>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Questions</h2>
         </div>
         <div class="faq reveal">
           <details>
             <summary>Is my business too small for AI?</summary>
-            <p>No. Our services are designed for teams of 1 to 50 people. Small teams often see the biggest gains because every hour saved goes straight back to the owner or a key employee.</p>
+            <p>No. Our services are designed for teams of 1 to 50 people. Small teams often see the biggest gains because every hour saved goes straight back to the owner.</p>
           </details>
           <details>
             <summary>Do I need to be technical?</summary>
@@ -418,138 +201,57 @@
           </details>
           <details>
             <summary>What happens to my customer data?</summary>
-            <p>We design every system with Canadian privacy law in mind, use business grade AI tools that don't train on your data, and set up access so only the right people see sensitive information.</p>
-          </details>
-          <details>
-            <summary>Will AI replace my staff?</summary>
-            <p>Our goal is to remove the repetitive parts of their jobs, not the people. Teams usually redirect the time saved into customer service, sales and growth.</p>
+            <p>We design with PIPEDA and BC PIPA in mind, use business grade AI tools that don't train on your data, and limit access to the right people.</p>
           </details>
           <details>
             <summary>How quickly will I see results?</summary>
-            <p>Most clients have their first automation live within two to three weeks of the audit. We prioritise quick wins so the project starts paying for itself early.</p>
-          </details>
-          <details>
-            <summary>What if something breaks?</summary>
-            <p>Every build includes 30 days of support, and our monthly plans include monitoring so we usually spot issues before you do.</p>
+            <p>Most first automations can go live within two to three weeks of the audit. We start with quick wins so the project pays for itself early.</p>
           </details>
         </div>
       </div>
     </section>
 
-    <!-- ========== CONTACT ========== -->
     <section class="section" id="contact">
       <div class="container contact">
-        <div class="contact__panel reveal">
-          <span class="eyebrow">Let's talk</span>
-          <h2>Find out what you could automate this month.</h2>
-          <p>Book a free 30 minute discovery call. You'll leave with at least three ideas you can use, whether or not we work together.</p>
+        <div class="reveal">
+          <h2>Let's talk.</h2>
+          <p class="contact__lead">Book a free 30 minute call. You'll leave with at least three ideas you can use, whether or not we work together.</p>
           <div class="contact__info">
-            <a href="mailto:hello@refitconsulting.ca">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
-              hello@refitconsulting.ca
-            </a>
-            <div>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-              Vancouver, BC. Serving all of Metro Vancouver
-            </div>
-            <div>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-              Replies within one business day
-            </div>
+            <a href="mailto:hello@refitconsulting.ca">hello@refitconsulting.ca</a>
+            <span>Vancouver, BC. Replies within one business day.</span>
           </div>
         </div>
 
         <!-- Replace YOUR_FORM_ID with a Formspree / Basin / Netlify Forms endpoint to receive submissions -->
         <form class="form reveal" id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-          <div class="form__row">
-            <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required /></div>
-            <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required /></div>
-          </div>
-          <div class="form__row">
-            <div class="field"><label for="company">Business name</label><input id="company" name="company" type="text" autocomplete="organization" /></div>
-            <div class="field">
-              <label for="size">Team size</label>
-              <select id="size" name="size">
-                <option>Just me</option>
-                <option selected>2 to 10</option>
-                <option>11 to 50</option>
-                <option>50+</option>
-              </select>
-            </div>
-          </div>
+          <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required /></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required /></div>
           <div class="field">
-            <label for="service">What are you interested in?</label>
+            <label for="service">Interested in</label>
             <select id="service" name="service">
-              <option>Workflow &amp; business automation</option>
-              <option>AI assistants &amp; integration</option>
-              <option>Website, media &amp; SEO</option>
+              <option>Workflow automation</option>
+              <option>AI assistants</option>
+              <option>Web, media &amp; SEO</option>
               <option>Tech &amp; AI advisory</option>
               <option>Not sure yet</option>
             </select>
           </div>
-          <div class="field">
-            <label for="message">What's taking up too much of your time?</label>
-            <textarea id="message" name="message" placeholder="e.g. We spend hours every week copying job details from emails into our scheduling software..."></textarea>
-          </div>
-          <button type="submit" class="btn btn--primary">
-            Request my free call
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </button>
+          <div class="field"><label for="message">What's taking up too much of your time?</label><textarea id="message" name="message"></textarea></div>
+          <button type="submit" class="btn btn--primary">Send</button>
           <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
-          <p class="form__note">We'll never share your information. No spam, ever.</p>
         </form>
       </div>
     </section>
   </main>
 
-  <!-- ========== FOOTER ========== -->
   <footer class="footer">
-    <div class="container">
-      <div class="footer__grid">
-        <div>
-          <a href="#top" class="brand">
-            <svg viewBox="0 0 40 40" aria-hidden="true">
-              <rect x="0.5" y="0.5" width="39" height="39" rx="10" fill="#0f1a22" stroke="rgba(45,212,191,0.35)"/>
-              <path d="M13 30V10h9a6 6 0 0 1 0 12h-9" fill="none" stroke="#e6edf3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M21 22l7 8" fill="none" stroke="#2dd4bf" stroke-width="3" stroke-linecap="round"/>
-              <circle cx="28" cy="30" r="3" fill="#2dd4bf"/>
-              <circle cx="13" cy="30" r="2.4" fill="#2dd4bf"/>
-            </svg>
-            <span>Refit<small>Consulting</small></span>
-          </a>
-          <p>Practical AI, automation and digital growth for small and mid-sized businesses in Metro Vancouver.</p>
-        </div>
-        <div>
-          <h4>Services</h4>
-          <ul>
-            <li><a href="#services">Business automation</a></li>
-            <li><a href="#services">AI assistants</a></li>
-            <li><a href="#services">Websites &amp; SEO</a></li>
-            <li><a href="#services">Tech advisory</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Company</h4>
-          <ul>
-            <li><a href="#process">How it works</a></li>
-            <li><a href="#pricing">Pricing</a></li>
-            <li><a href="#faq">FAQ</a></li>
-            <li><a href="logos.html">Brand &amp; logos</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Contact</h4>
-          <ul>
-            <li><a href="mailto:hello@refitconsulting.ca">hello@refitconsulting.ca</a></li>
-            <li><a href="#contact">Book a free call</a></li>
-            <li><a href="#">LinkedIn</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer__bottom">
-        <span>&copy; <span id="year">2026</span> Refit Consulting. Vancouver, British Columbia.</span>
-        <span>Proudly serving businesses on the traditional territories of the Musqueam, Squamish and Tsleil-Waututh Nations.</span>
-      </div>
+    <div class="container footer__inner">
+      <span>&copy; <span id="year">2026</span> Refit Consulting, Vancouver BC</span>
+      <nav aria-label="Footer">
+        <a href="mailto:hello@refitconsulting.ca">Email</a>
+        <a href="#">LinkedIn</a>
+        <a href="logos.html">Brand</a>
+      </nav>
     </div>
   </footer>
 
