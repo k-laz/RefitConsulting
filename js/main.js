@@ -40,28 +40,29 @@ if ("IntersectionObserver" in window) {
 // Footer year
 document.getElementById("year").textContent = new Date().getFullYear();
 
-// Contact form: submits via fetch once a real endpoint is configured
-const form = document.getElementById("contactForm");
-const status = document.getElementById("formStatus");
-form.addEventListener("submit", async (e) => {
-  e.preventDefault();
-  if (form.action.includes("YOUR_FORM_ID")) {
-    status.textContent = "Form endpoint not connected yet. Please email hello@refitconsulting.ca for now.";
-    return;
-  }
-  status.textContent = "Sending...";
-  try {
-    const res = await fetch(form.action, {
-      method: "POST",
-      body: new FormData(form),
-      headers: { Accept: "application/json" },
-    });
-    if (!res.ok) throw new Error("Request failed");
-    form.reset();
-    status.textContent = "Thanks! We'll be in touch within one business day.";
-  } catch {
-    status.textContent = "Something went wrong. Please email hello@refitconsulting.ca instead.";
-  }
+// Forms (contact and pricing request): submit via fetch once a real endpoint is configured
+document.querySelectorAll("form.form").forEach((form) => {
+  const status = form.querySelector(".form__status");
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (form.action.includes("YOUR_FORM_ID")) {
+      status.textContent = "Form endpoint not connected yet. Please email hello@refitconsulting.ca for now.";
+      return;
+    }
+    status.textContent = "Sending...";
+    try {
+      const res = await fetch(form.action, {
+        method: "POST",
+        body: new FormData(form),
+        headers: { Accept: "application/json" },
+      });
+      if (!res.ok) throw new Error("Request failed");
+      form.reset();
+      status.textContent = "Thanks! We'll be in touch within one business day.";
+    } catch {
+      status.textContent = "Something went wrong. Please email hello@refitconsulting.ca instead.";
+    }
+  });
 });
 
 // Pause the hero graphic's motion for visitors who prefer reduced motion

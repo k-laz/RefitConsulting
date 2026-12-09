@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Refit Consulting | AI &amp; Automation for Vancouver</title>
-  <meta name="claude:search" content="A minimal, dark one page website with a turquoise accent for an AI and automation consultancy serving small businesses. Visitors read a large headline, four services, a four step process, pricing tiers, an FAQ and a simple contact form. Includes a separate brand page with six logo concepts, palette and typography." />
-  <meta name="description" content="Refit Consulting helps Vancouver small and mid-sized businesses save time and grow with AI, workflow automation, websites, SEO and practical tech advisory." />
+  <title>Refit Consulting | AI &amp; Automation Consulting</title>
+  <meta name="claude:search" content="A minimal, dark one page website with a turquoise accent for an AI and automation consultancy serving small businesses. Visitors read a large headline, four services, a four step process, a pricing request form, an FAQ and a simple contact form. Includes a separate brand page with six logo concepts, palette and typography." />
+  <meta name="description" content="Refit Consulting helps small and mid-sized businesses save time and grow with AI, workflow automation, websites, SEO and practical tech advisory." />
   <meta name="theme-color" content="#070b10">
   <link rel="icon" href="logos/favicon.svg" type="image/svg+xml" />
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Refit Consulting | AI & Automation for Vancouver SMBs" />
+  <meta property="og:title" content="Refit Consulting | AI & Automation Consulting" />
   <meta property="og:description" content="Practical AI, automation, web and SEO for small and mid-sized businesses." />
   <meta property="og:type" content="website" />
 
@@ -26,8 +26,6 @@
     "@type": "ProfessionalService",
     "name": "Refit Consulting",
     "description": "AI, workflow automation, web, SEO and technology advisory for small and mid-sized businesses.",
-    "areaServed": ["Vancouver", "Burnaby", "Richmond", "Surrey", "North Vancouver", "West Vancouver", "Coquitlam", "New Westminster"],
-    "address": { "@type": "PostalAddress", "addressLocality": "Vancouver", "addressRegion": "BC", "addressCountry": "CA" },
     "email": "hello@refitconsulting.ca"
   }
   </script>
@@ -63,7 +61,7 @@
     <section class="hero">
       <div class="container hero__grid">
         <div>
-        <span class="eyebrow">AI &amp; automation consulting, Vancouver</span>
+        <span class="eyebrow">AI &amp; automation consulting</span>
         <h1>Less busywork. More business<span>.</span></h1>
         <p class="hero__lead">We help small and mid-sized businesses put AI and automation to work, in plain English and around the way you already operate.</p>
         <div class="hero__cta">
@@ -110,7 +108,7 @@
           <article class="service reveal">
             <span class="service__num">03</span>
             <h3>Web, media &amp; SEO</h3>
-            <p>Fast, modern websites and content that help Vancouver customers find you on Google, Maps and AI search.</p>
+            <p>Fast, modern websites and content that help customers find you on Google, Maps and AI search.</p>
           </article>
           <article class="service reveal">
             <span class="service__num">04</span>
@@ -157,44 +155,25 @@
       <div class="container">
         <div class="section-head reveal">
           <h2>Pricing</h2>
-          <p>Every project starts with a fixed quote. No hourly meter running in the background.</p>
+          <p>Every business is different, so every project gets a fixed quote. Tell us what you need and we'll send pricing within one business day.</p>
         </div>
-        <div class="pricing reveal">
-          <div class="plan">
-            <h3>Readiness audit</h3>
-            <p class="plan__desc">Find where AI will pay off.</p>
-            <div class="plan__price">$1,500<small>CAD, fixed</small></div>
-            <ul>
-              <li>Workflow and tools review</li>
-              <li>Top opportunities with ROI</li>
-              <li>90 day roadmap</li>
-            </ul>
-            <a href="#contact" class="link">Book an audit</a>
+        <form class="form form--inline reveal" id="pricingForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+          <input type="hidden" name="_subject" value="Pricing request" />
+          <div class="field"><label for="p-name">Name</label><input id="p-name" name="name" type="text" autocomplete="name" required /></div>
+          <div class="field"><label for="p-email">Email</label><input id="p-email" name="email" type="email" autocomplete="email" required /></div>
+          <div class="field">
+            <label for="p-service">Service</label>
+            <select id="p-service" name="service">
+              <option>Workflow automation</option>
+              <option>AI assistants</option>
+              <option>Web, media &amp; SEO</option>
+              <option>Tech &amp; AI advisory</option>
+              <option>Not sure yet</option>
+            </select>
           </div>
-          <div class="plan">
-            <h3>Automation sprint</h3>
-            <p class="plan__desc">Build and launch your biggest wins.</p>
-            <div class="plan__price">$4,500+<small>CAD per project</small></div>
-            <ul>
-              <li>2 to 4 workflows end to end</li>
-              <li>Team training</li>
-              <li>30 days of support</li>
-            </ul>
-            <a href="#contact" class="link">Start a sprint</a>
-          </div>
-          <div class="plan">
-            <h3>Ongoing partner</h3>
-            <p class="plan__desc">Advisory and improvements as you grow.</p>
-            <div class="plan__price">$1,200+<small>CAD per month</small></div>
-            <ul>
-              <li>Monthly strategy session</li>
-              <li>Monitoring and maintenance</li>
-              <li>Cancel anytime</li>
-            </ul>
-            <a href="#contact" class="link">Talk to us</a>
-          </div>
-        </div>
-        <p class="pricing__note">Prices exclude GST. Software subscriptions are billed to you directly, so you always own your accounts.</p>
+          <button type="submit" class="btn btn--primary">Request pricing</button>
+          <p class="form__status" role="status" aria-live="polite"></p>
+        </form>
       </div>
     </section>
 
@@ -231,7 +210,7 @@
           <p class="contact__lead">Book a free 30 minute call. You'll leave with at least three ideas you can use, whether or not we work together.</p>
           <div class="contact__info">
             <a href="mailto:hello@refitconsulting.ca">hello@refitconsulting.ca</a>
-            <span>Vancouver, BC. Replies within one business day.</span>
+            <span>Replies within one business day.</span>
           </div>
         </div>
 
@@ -251,7 +230,7 @@
           </div>
           <div class="field"><label for="message">What's taking up too much of your time?</label><textarea id="message" name="message"></textarea></div>
           <button type="submit" class="btn btn--primary">Send</button>
-          <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+          <p class="form__status" role="status" aria-live="polite"></p>
         </form>
       </div>
     </section>
@@ -259,7 +238,7 @@
 
   <footer class="footer">
     <div class="container footer__inner">
-      <span>&copy; <span id="year">2026</span> Refit Consulting, Vancouver BC</span>
+      <span>&copy; <span id="year">2026</span> Refit Consulting</span>
       <nav aria-label="Footer">
         <a href="mailto:hello@refitconsulting.ca">Email</a>
         <a href="#">LinkedIn</a>
